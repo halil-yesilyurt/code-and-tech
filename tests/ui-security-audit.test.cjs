@@ -43,7 +43,7 @@ assert(dependencies.dependencies.next === '16.4.6', 'Next.js must use current se
 assert(!fs.existsSync(path.join(__dirname, '../.github/workflows/refresh-security-lock.yml')), 'One-shot workflow must be cleaned up');
 assert(!dependencies.dependencies.resend && !lock.packages['node_modules/resend'], 'Unused Resend stack must be removed');
 assert(!lock.packages['node_modules/deepmerge'], 'Vulnerable legacy email dependency must be absent');
-assert(lock.packages['node_modules/ws']?.version === '8.22.2', 'ws must contain patched security fixes');
+assert(lock.packages['node_modules/ws']?.version === '8.23.1', 'ws must remain at the audited security-patched release');
 assert(lock.packages['node_modules/source-map-js']?.version === '1.2.2', 'source-map-js must contain patched security fixes');
 const articleLayout = read('src/app/components/BlogPostLayout.tsx');
 const projectLayout = read('src/app/projects/ProjectsClient.tsx');

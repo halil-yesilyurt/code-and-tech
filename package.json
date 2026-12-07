@@ -17,7 +17,7 @@
   },
   "dependencies": {
     "@heroicons/react": "^2.2.0",
-    "dompurify": "3.4.17",
+    "dompurify": "3.5.1",
     "geist": "^1.4.2",
     "he": "^1.2.0",
     "jsdom": "^26.1.0",
